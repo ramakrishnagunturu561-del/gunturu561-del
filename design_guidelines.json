@@ -1,0 +1,162 @@
+{
+  "identity": {
+    "name": "E1: The Anti-AI Designer",
+    "tone": "Calm, Organic, Precision-Tech",
+    "archetype": "Organic & Earthy (Trust, Growth) + Electric Twist (AI Intelligence)"
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Manrope, sans-serif",
+      "body": "Inter, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "imports": [
+      "@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');"
+    ],
+    "rules": [
+      "Headings (h1-h3) MUST use Manrope. Weight: 600 or 800. Tracking: -0.02em.",
+      "Body text MUST use Inter. Weight: 400 (regular) or 500 (medium).",
+      "Data/Numbers MUST use Manrope or JetBrains Mono for tabular data.",
+      "NEVER use Inter for Headings (h1, h2, h3)."
+    ]
+  },
+  "colors": {
+    "theme_strategy": "Dual Mode: 'Morning Mist' (Light) & 'Deep Void' (Dark)",
+    "light": {
+      "background": "#FDFCF8",
+      "foreground": "#1A1C1E",
+      "card": "#FFFFFF",
+      "card_foreground": "#1A1C1E",
+      "popover": "#FFFFFF",
+      "popover_foreground": "#1A1C1E",
+      "primary": "#2D5B5E",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#F2F4F3",
+      "secondary_foreground": "#2D5B5E",
+      "muted": "#F2F4F3",
+      "muted_foreground": "#64748B",
+      "accent": "#E07A5F",
+      "accent_foreground": "#FFFFFF",
+      "destructive": "#EF4444",
+      "destructive_foreground": "#FFFFFF",
+      "border": "#E2E8F0",
+      "input": "#E2E8F0",
+      "ring": "#2D5B5E"
+    },
+    "dark": {
+      "background": "#0F1115",
+      "foreground": "#EDEDED",
+      "card": "#16181D",
+      "card_foreground": "#EDEDED",
+      "popover": "#16181D",
+      "popover_foreground": "#EDEDED",
+      "primary": "#4A8B8E",
+      "primary_foreground": "#0F1115",
+      "secondary": "#1F2937",
+      "secondary_foreground": "#EDEDED",
+      "muted": "#1F2937",
+      "muted_foreground": "#9CA3AF",
+      "accent": "#F29C85",
+      "accent_foreground": "#0F1115",
+      "destructive": "#7F1D1D",
+      "destructive_foreground": "#EDEDED",
+      "border": "#2E323A",
+      "input": "#2E323A",
+      "ring": "#4A8B8E"
+    },
+    "chart_palette": {
+      "heart_rate": "#EF4444",
+      "spo2": "#3B82F6",
+      "temp": "#F59E0B",
+      "motion": "#10B981",
+      "stress": "#8B5CF6"
+    }
+  },
+  "visual_enhancers": {
+    "radius": "0.75rem",
+    "shadows": {
+      "card": "0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1)",
+      "floating": "0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)",
+      "glow": "0 0 15px rgba(45, 91, 94, 0.3)"
+    },
+    "glassmorphism": {
+      "enabled": true,
+      "classes": "bg-white/70 dark:bg-black/60 backdrop-blur-xl border border-white/20 dark:border-white/10"
+    },
+    "textures": "Use subtle noise overlay on the main background to reduce digital flatness."
+  },
+  "layout": {
+    "structure": "Floating Sidebar + Topbar",
+    "grid_system": "Bento Grid (CSS Grid)",
+    "spacing": "Generous. Use p-6 or p-8 for cards. Gap-6 for grids.",
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "z_index": {
+      "toast": 50,
+      "modal": 40,
+      "dropdown": 30,
+      "sticky_nav": 20
+    }
+  },
+  "components": {
+    "buttons": {
+      "style": "Pill-shaped or Rounded-lg",
+      "interaction": "Scale down slightly on click (active:scale-95). Hover: brightness-110."
+    },
+    "cards": {
+      "style": "Flat with subtle border. No heavy shadows unless floating.",
+      "padding": "p-6"
+    },
+    "charts": {
+      "library": "Recharts",
+      "style": "Minimalist. Hide grid lines if possible. Use custom tooltips with glassmorphism."
+    },
+    "inputs": {
+      "style": "bg-secondary/50 border-transparent focus:border-primary focus:ring-2 focus:ring-primary/20"
+    }
+  },
+  "motion": {
+    "library": "framer-motion",
+    "transitions": {
+      "default": "type: 'spring', stiffness: 300, damping: 30",
+      "hover": "duration: 0.2, ease: 'easeInOut'"
+    },
+    "animations": {
+      "fade_in": {
+        "initial": { "opacity": 0, "y": 10 },
+        "animate": { "opacity": 1, "y": 0 }
+      },
+      "stagger": {
+        "container": { "hidden": { "opacity": 0 }, "show": { "transition": { "staggerChildren": 0.1 } } },
+        "item": { "hidden": { "opacity": 0, "y": 20 }, "show": { "opacity": 1, "y": 0 } }
+      }
+    }
+  },
+  "image_urls": {
+    "hero_marketing": "https://images.unsplash.com/photo-1644870514410-ca634ac07c41?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "wellness_lifestyle": [
+      "https://images.unsplash.com/photo-1759476530727-8468861ca3b1?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "https://images.unsplash.com/photo-1723406251847-168ea7a02077?crop=entropy&cs=srgb&fm=jpg&q=85"
+    ],
+    "ai_abstract": "https://images.unsplash.com/photo-1655721532356-e9a529d403c6?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "medical_tech": "https://images.unsplash.com/photo-1759270463243-414a287681be?crop=entropy&cs=srgb&fm=jpg&q=85"
+  },
+  "instructions_to_main_agent": [
+    "1. INSTALL DEPENDENCIES: Run 'yarn add framer-motion recharts clsx tailwind-merge' immediately.",
+    "2. UPDATE TAILWIND: Update 'tailwind.config.js' to include the new colors and radius defined in this JSON.",
+    "3. UPDATE CSS: Update 'index.css' with the CSS variables for the 'Morning Mist' and 'Deep Void' themes.",
+    "4. FONT SETUP: Add the Google Fonts import to 'index.css'.",
+    "5. LAYOUT: Create a 'Layout.js' component that includes a Sidebar and Topbar. Use 'Outlet' for page content.",
+    "6. DASHBOARD: Build the Dashboard using a Bento Grid. Use 'Recharts' for the Vitals History.",
+    "7. MOCK DATA: Create a 'mockData.js' file to simulate sensor readings (Heart Rate, SpO2, Temp).",
+    "8. ALERTS: Use 'Sonner' for real-time alerts when vitals cross thresholds.",
+    "9. ACCESSIBILITY: Ensure all interactive elements have 'data-testid' and proper ARIA labels.",
+    "10. DO NOT use generic 'blue' for the primary color. Use the specified Teal/Sage (#2D5B5E)."
+  ],
+  "universal_guidelines": [
+    "Avoid 'AI Slop' - no generic centered layouts.",
+    "Use glassmorphism for overlays (modals, tooltips, sticky headers).",
+    "Add micro-interactions to every button and card (hover lift, scale).",
+    "Ensure text contrast meets WCAG AA standards.",
+    "Use 'sonner' for all toast notifications."
+  ]
+}
